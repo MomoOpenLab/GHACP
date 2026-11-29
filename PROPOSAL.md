@@ -133,14 +133,21 @@ Recurring problems should generate specific improvement suggestions rather than 
 
 Protocol changes must remain subject to user approval.
 
-9. Accessibility
+9. Accessibility and Commercial Adoption
 
-Basic collaboration configuration should ideally be available to all users, including free-plan users.
+Broad accessibility is encouraged but is not a mandatory requirement.
 
-AI literacy and effective collaboration should not depend on purchasing advanced subscriptions.
+The founder welcomes commercial adoption of GHACP-related concepts, including integration into premium models, advanced work modes, and paid subscription tiers.
 
-The feature should help users discover relevant capabilities without manipulating them toward paid upgrades.
+Advanced collaboration capabilities may require greater reasoning capacity, computational resources, context availability, tool access, and agentic execution capabilities.
 
+Users should receive transparent explanations of the capabilities and limitations associated with their selected models and subscription plans.
+
+Commercial implementation should coexist with independent development and open publication of eligible GHACP materials.
+
+Paid access should not be represented as a guarantee of perfect protocol compliance or successful execution.
+
+For the founder’s detailed position, refer to COMMERCIAL.md.
 10. Minimum Viable Product
 
 An initial implementation could include:
